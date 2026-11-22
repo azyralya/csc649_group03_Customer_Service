@@ -2,8 +2,8 @@
 [This chatbot assists customers of a fashion retail store by answering enquiries about products, sizes, availability, delivery, payments, and return policies.]
  
 ## Team
-| Name                                  | GitHub username | Role               |
-|---|---|
+| Name | GitHub username | Role |
+|---|---|---|
 | Nur Azyra Alya binti Md Isham         | azyralya        | Project Leader     |
 | Siti Khadijah binti Mohd Pariff       | khadijahpariff  | Frontend Developer |
 | Siti Norhaida Azmina binti Mohd Yunus | haidaazmina     | Domain Specialist  |
