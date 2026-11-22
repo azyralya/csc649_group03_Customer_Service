@@ -1,5 +1,5 @@
 # StyleAssist: AI-Powered Customer Service Chatbot for Fashion Retail 
-[This chatbot assists customers of a fashion retail store by answering enquiries about products, sizes, availability, delivery, payments, and return policies.]
+This chatbot assists customers of a fashion retail store by answering enquiries about products, sizes, availability, delivery, payments, and return policies.
  
 ## Team
 | Name | GitHub username | Role |
@@ -136,8 +136,67 @@ StyleAssist searches the custom FAQ dataset first using TF-IDF and cosine simila
 
 This implementation uses retrieval-first processing with an AI fallback; retrieved FAQ answers are not injected into Gemini prompts.
  
-## How to run
-[Install packages, set up .env, start the app]
+## How to Run
+### Prerequisites
+
+- Python 3 installed
+- Git installed
+- Internet connection for Gemini API requests
+- A valid Google Gemini API key for AI-generated responses
+
+### Step 1: Clone the Repository
+
+Open a terminal and run:
+
+```bash
+git clone https://github.com/azyralya/csc649_group03_Customer_Service.git
+cd csc649_group03_Customer_Service
+```
+
+### Step 2: Install Dependencies
+
+Install the required Python packages:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+The project uses Streamlit, Google GenAI, python-dotenv, scikit-learn and pandas.
+
+### Step 3: Configure the Gemini API Key
+
+1. Find `.env.example` in the project root folder.
+2. Create a new file named `.env` in the same folder.
+3. Add the following line to `.env`:
+
+```env
+GEMINI_API_KEY=your_actual_api_key_here
+```
+
+Replace the placeholder with your own valid API key. Do not commit `.env` or share your API key publicly.
+
+### Step 4: Run StyleAssist
+
+From the project root folder, start the Streamlit application:
+
+```bash
+python -m streamlit run app/main.py
+```
+
+Open the local URL displayed by Streamlit in your browser.
+
+### Step 5: Test the Chatbot
+
+Try asking:
+
+- What sizes are available at StyleHub?
+- How long does delivery take?
+- What is the return policy?
+- Can you suggest a smart-casual outfit?
+
+StyleAssist searches the custom FAQ dataset first. If no sufficiently similar FAQ is found, it attempts to generate an answer using Gemini.
+
+**Note:** FAQ retrieval can work without a Gemini API key, but Gemini fallback responses require a valid API key and an available API service.
  
 ## Demo
 [Link to the video, and screenshots]
