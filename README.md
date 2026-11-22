@@ -9,7 +9,6 @@
 | Nurul Saiyidah binti Mohd Rohim       | saiyidahrohim   | Backend Developer  |
  
 ## Domain and Dataset
-
 **Domain:** Customer Service – Fashion Retail
 
 **Fictional Retailer:** StyleHub
@@ -38,7 +37,55 @@ The FAQ dataset supports StyleAssist's retrieval functionality by providing pred
 For additional dataset documentation, see [`data/README.md`](data/README.md).
  
 ## Architecture
-[Dataset -> model/API -> retrieval -> user interface. Add a diagram.]
+StyleAssist uses a hybrid chatbot architecture that combines FAQ retrieval with Google Gemini AI as a fallback.
+
+### Backend Workflow
+
+1. The customer submits a question to StyleAssist.
+2. `src/chatbot_backend.py` validates the input.
+3. `src/faq_retrieval.py` searches the custom FAQ dataset using TF-IDF and cosine similarity.
+4. If the highest similarity score is at least `0.25`, the matching FAQ answer is returned.
+5. Otherwise, `src/gemini_backend.py` sends the question and a fashion retail customer-service prompt to the configured Gemini model.
+6. The backend returns the FAQ answer, generated response, or an appropriate error message.
+
+### Main Components
+
+| Component | File | Purpose |
+|---|---|---|
+| Chatbot backend | `src/chatbot_backend.py` | Validates questions and selects FAQ retrieval or Gemini fallback |
+| FAQ retrieval | `src/faq_retrieval.py` | Uses TF-IDF and cosine similarity to retrieve FAQ answers |
+| Gemini integration | `src/gemini_backend.py` | Generates responses when no FAQ match is found |
+| Custom dataset | `data/fashion_faq.csv` | Stores 40 fashion retail question-and-answer pairs |
+| User interface | `app/main.py` | Streamlit frontend for customer interaction |
+
+### System Flow
+
+```text
+Customer Question
+        |
+        v
+Input Validation
+        |
+        v
+FAQ Retrieval (TF-IDF + Cosine Similarity)
+        |
+        v
+Best Similarity Score >= 0.25?
+        |
+   +----+----+
+   |         |
+  Yes        No
+   |         |
+   v         v
+FAQ Answer   Gemini API
+   |         |
+   +----+----+
+        |
+        v
+Chatbot Response
+```
+
+The FAQ retrieval method is used first. Gemini is called only when no FAQ match meets the similarity threshold.
  
 ## Model
 [Google Gemini API, why, and the main parameters]
