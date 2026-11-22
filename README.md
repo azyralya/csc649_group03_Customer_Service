@@ -202,7 +202,28 @@ StyleAssist searches the custom FAQ dataset first. If no sufficiently similar FA
 [Link to the video, and screenshots]
  
 ## Limitations
-[What the chatbot cannot do, and where it makes mistakes]
+
+StyleAssist is an academic prototype designed to demonstrate AI-powered customer service for StyleHub, a fictional fashion retailer.
+
+The system has the following limitations:
+
+1. **Limited FAQ Dataset:** The chatbot uses 40 predefined question-and-answer pairs. Questions outside the dataset may not have a matching FAQ answer.
+
+2. **Similarity-Based Retrieval:** The FAQ retrieval component uses TF-IDF and cosine similarity with a threshold of `0.25`. It may occasionally select an incorrect or less relevant answer when questions contain similar words but have different meanings.
+
+3. **Gemini API Dependency:** AI-generated responses require a valid Gemini API key, an internet connection and an available API service. If the API is unavailable, the chatbot displays a fallback message.
+
+4. **Potential AI Inaccuracies:** Gemini-generated responses may be incomplete, inaccurate or inconsistent. The prompt instructs Gemini not to invent store-specific policies, but this cannot guarantee that every generated response will be correct.
+
+5. **Fictional Store Information:** StyleHub is a fictional retailer. Its product information, shipping fees, delivery estimates and return policies are examples created for this academic project.
+
+6. **No Live Retail System Integration:** The supplied backend does not connect to a live inventory, order tracking, payment or customer account database. Therefore, the chatbot cannot independently verify actual stock levels, process payments or check real customer orders.
+
+7. **English-Focused FAQ Retrieval:** The FAQ dataset is written in English, and the TF-IDF vectorizer uses English stop words. Questions written in other languages may not retrieve relevant FAQ answers reliably.
+
+### Future Improvements
+
+Possible improvements include expanding the FAQ dataset, refining the retrieval threshold, supporting multiple languages, improving AI response validation and integrating real-time retail information.
  
 ## GenAI use
 [Which tools you used, and for what]
