@@ -29,51 +29,35 @@ The purpose of system testing is to evaluate the functionality, reliability, and
 
 | Test ID | Test Case | Expected Result | Actual Result | Status |
 |---|---|---|---|---|
-| ST01 | FAQ Retrieval | Chatbot provides a relevant answer consistent with the dataset | Relevant answer matched the dataset | Pass |
-| ST02 | AI Fashion Recommendation | Chatbot provides a relevant outfit recommendation | AI service unavailable during an earlier attempt; final retest result to be recorded | Pending verification |
-| ST03 | Invalid Input Handling | Chatbot handles invalid or unsupported input appropriately | Add actual observed result | To update |
-| ST04 | Error Handling | Chatbot displays an appropriate message when an error occurs | Add actual observed result | To update |
-| ST05 | Popular Questions | Suggested questions can be selected and submitted | Add actual observed result | To update |
-| ST06 | Clear Chat | Previous messages are cleared successfully | Add actual observed result | To update |
+| FT01 | FAQ question | Chatbot provides a relevant answer consistent response to a customer service question | A relevant FAQ response was received | Pass |
+| FT02 | AI Fashion Recommendation | Chatbot provides a relevant outfit recommendation | A fashion recommendation was received without errors | Pass |
+| FT03 | Popular Questions | Clicking a suggested question automatically submits it | The selected question was submitted and answered | Pass |
+| FT04 | Repeated question selection | A previously selected popular question can be selected again | The question was submitted again successfully | Pass |
+| FT05 | Welcome message restoration |The original welcome message reappears after clearing the chat | The welcome message was restored | Pass |
+| FT06 | Clear Chat | Previous messages disappear when Clear Chat is clicked | Previous messages were removed | Pass |
+| FT07 | Chat after clearing | Users can start a new conversation after clearing the chat | New questions were answered and the chat could be cleared again | Pass |
+| FT08 | Frontend interface | The chatbot interface, sidebar and theme display correctly | All interface elements displayed correctly | Pass |
 
-## 5. Sample Chatbot Interactions
-
-### Successful FAQ Interaction
-
-**Question:** What is StyleHub's return policy?
-
-**Result:** The chatbot provided a relevant response consistent with the FAQ dataset.
-
-**Status:** Pass
-
-### AI Fashion Recommendation Interaction
-
-**Question:** Can you suggest a smart-casual outfit for a university presentation in hot weather?
-
-**Observed issue:** During an earlier attempt, the chatbot displayed: "Sorry, our AI service is currently unavailable."
-
-**Final retest result:** To be confirmed.
-
-## 6. Testing Evidence
-
-Testing screenshots are collected to document chatbot responses and system behaviour.
+## 5. Testing Evidence
 
 Confirmed screenshot:
+<img width="940" height="439" alt="image" src="https://github.com/user-attachments/assets/8ae2c86a-354a-46ff-bcc8-5db6e0c4e1fb" />
+The figure shows the main interface of StyleAssist, developed using Streamlit. It includes the welcome message, popular suggested questions, sidebar navigation and Pastel Baby Blue theme.
 
-- ST01_FAQ_Retrieval_Test.png
+<img width="940" height="428" alt="image" src="https://github.com/user-attachments/assets/f0bd4070-f328-4e23-9fbd-c403ef20f11d" />
+The figure shows a customer asking about StyleHub's return policy through the Streamlit chat interface. StyleAssist processes the question using the integrated chatbot backend and displays the response in the conversation.
 
-Additional screenshots should be listed here after they have been verified and uploaded.
+<img width="940" height="427" alt="image" src="https://github.com/user-attachments/assets/90318417-8855-444a-a9af-c59ae80a32fd" />
+The figure shows StyleAssist responding to a user's request for an outfit recommendation for a university presentation. The chatbot provides fashion-related suggestions through the Streamlit interface, demonstrating its ability to handle customer enquiries beyond basic store information.
 
-## 7. Challenges and Limitations
 
-An AI service availability error was observed during fashion recommendation testing.
+## 6. Testing Summary
 
-The cause of the error and the final resolution status should be documented after verification.
+A total of eight frontend functional test cases were completed. All eight tests passed successfully. The results show that the Streamlit interface, chatbot interaction, popular-question functionality and Clear Chat feature operated as expected.
 
-## 8. Testing Conclusion
+The fashion recommendation test confirmed that the chatbot returned a relevant response, although the test did not independently verify whether the response came from FAQ retrieval or Gemini AI.
 
-The FAQ retrieval test passed successfully.
 
-Other system tests have been performed, but their individual final results must be entered into this report before the overall testing outcome can be confirmed.
+## 7. Conclusion
 
-This report will provide supporting evidence for the CSC649 final presentation.
+The StyleAssist frontend passed all recorded functional tests after integration into the main project branch. The interface is functioning as expected based on the tested scenarios.
