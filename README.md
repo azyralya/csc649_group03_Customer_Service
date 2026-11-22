@@ -3,6 +3,7 @@
  
 ## Team
 | Name                                  | GitHub username | Role               |
+|---|---|
 | Nur Azyra Alya binti Md Isham         | azyralya        | Project Leader     |
 | Siti Khadijah binti Mohd Pariff       | khadijahpariff  | Frontend Developer |
 | Siti Norhaida Azmina binti Mohd Yunus | haidaazmina     | Domain Specialist  |
@@ -88,7 +89,52 @@ Chatbot Response
 The FAQ retrieval method is used first. Gemini is called only when no FAQ match meets the similarity threshold.
  
 ## Model
-[Google Gemini API, why, and the main parameters]
+### AI Model and API
+
+StyleAssist integrates the Google Gemini API using the `google-genai` Python SDK.
+
+The model configured in `src/gemini_backend.py` is `gemini-3.5-flash`. This is the model identifier specified in the project code.
+
+Gemini is used as a fallback when the FAQ retrieval component cannot find a sufficiently similar question in the custom dataset.
+
+### Reason for Using Gemini
+
+Gemini allows StyleAssist to generate responses to customer questions that are not covered by the predefined FAQ dataset, including general fashion advice and outfit recommendations.
+
+### Model Configuration
+
+| Setting | Configuration |
+|---|---|
+| AI provider | Google Gemini |
+| Configured model identifier | `gemini-3.5-flash` |
+| Python SDK | `google-genai` |
+| API key environment variable | `GEMINI_API_KEY` |
+| API method | `client.models.generate_content()` |
+| Temperature | Not explicitly configured |
+| Maximum output tokens | Not explicitly configured |
+| Gemini fallback condition | FAQ similarity score below `0.25` |
+
+### Prompt Design
+
+The Gemini prompt instructs StyleAssist to:
+
+- Act as a friendly fashion retail customer service assistant.
+- Answer customer questions politely and clearly.
+- Focus on clothing, sizing, fashion recommendations, delivery, returns, payments and orders.
+- Avoid inventing store-specific policies.
+- Recommend contacting store support when policy information is uncertain.
+
+### Error Handling
+
+The backend checks whether `GEMINI_API_KEY` is available before making an API request.
+
+If the API key is missing, the model returns no text, or an API exception occurs, the chatbot returns an appropriate fallback message instead of displaying technical error details to the customer.
+
+### Integration with FAQ Retrieval
+
+StyleAssist searches the custom FAQ dataset first using TF-IDF and cosine similarity. If the highest similarity score is at least `0.25`, the matching FAQ answer is returned directly. Otherwise, the customer question is sent to Gemini with the customer service prompt.
+
+This implementation uses retrieval-first processing with an AI fallback; retrieved FAQ answers are not injected into Gemini prompts.
  
 ## How to run
 [Install packages, set up .env, start the app]
