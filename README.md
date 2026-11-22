@@ -199,7 +199,14 @@ StyleAssist searches the custom FAQ dataset first. If no sufficiently similar FA
 **Note:** FAQ retrieval can work without a Gemini API key, but Gemini fallback responses require a valid API key and an available API service.
  
 ## Demo
-[Link to the video, and screenshots]
+[Link to the video and screenshots]
+
+<img width="940" height="439" alt="image" src="https://github.com/user-attachments/assets/229effe5-1b1a-40a4-90f7-659efcdaf3fb" />
+Figure 1: StyleAssist Chatbot Welcome Interface
+<img width="940" height="428" alt="image" src="https://github.com/user-attachments/assets/012bf514-0409-4a5b-9f12-b7fe794147f8" />
+Figure 2: StyleAssist Chatbot FAQ Conversation
+<img width="940" height="427" alt="image" src="https://github.com/user-attachments/assets/237d2069-16fa-4730-8118-02eaa4ba8def" />
+Figure 3: StyleAssist Fashion Recommendation Conversation
  
 ## Limitations
 
@@ -225,5 +232,8 @@ The system has the following limitations:
 
 Possible improvements include expanding the FAQ dataset, refining the retrieval threshold, supporting multiple languages, improving AI response validation and integrating real-time retail information.
  
-## GenAI use
-[Which tools you used, and for what]
+## GenAI Use
+
+ChatGPT was used to support code understanding and project documentation. Google Gemini was integrated to generate chatbot responses when no suitable FAQ match was found.
+
+The group reviewed and tested the results. Further details are provided in the official FSKM GenAI declaration.
