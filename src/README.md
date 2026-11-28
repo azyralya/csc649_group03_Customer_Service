@@ -1,4 +1,3 @@
-
 # StyleAssist Backend
 
 This folder contains the Python backend for StyleAssist,
@@ -8,35 +7,72 @@ a fictional fashion retail store.
 ## Technologies
 
 - Python
-- Google Gemini API (planned)
+- Google Gemini API
+- Pandas
+- Scikit-learn
+- Python-dotenv
 - CSV dataset
-- Text similarity retrieval
+- TF-IDF vectorization
+- Cosine similarity
 
-## Planned Backend Features
+## Implemented Backend Features
 
 1. Load the fashion retail FAQ dataset from CSV.
 2. Receive customer questions from the Streamlit frontend.
-3. Find relevant question-answer pairs from the dataset.
-4. Prepare a prompt using the retrieved information.
-5. Send the prompt to the Gemini AI model.
-6. Return the generated answer to the frontend.
-7. Handle unsupported questions and API errors.
+3. Validate customer input.
+4. Identify relevant FAQ answers using TF-IDF and cosine similarity.
+5. Return the matching FAQ answer when the similarity score meets the threshold of 0.25.
+6. Generate an AI response using Google Gemini when no suitable FAQ match is found.
+7. Return the chatbot response to the frontend.
+8. Handle invalid input and Gemini API errors.
 
-## Planned Python Files
+## Python Files
 
-- chatbot.py
-  Main chatbot response logic.
+### chatbot_backend.py
 
-- retrieval.py
-  Dataset loading and question matching.
+Manages the main chatbot response logic and coordinates
+FAQ retrieval and Gemini response generation.
 
-- llm.py
-  Gemini API integration.
+### faq_retrieval.py
+
+Loads the custom FAQ dataset and retrieves relevant answers
+using TF-IDF vectorization and cosine similarity.
+
+### gemini_backend.py
+
+Manages Google Gemini API integration, prompt instructions,
+AI response generation and API error handling.
+
+## Backend Workflow
+
+1. The customer submits a question through the Streamlit interface.
+2. The backend validates the question.
+3. The FAQ retrieval component calculates the similarity score.
+4. If a suitable FAQ match is found, the corresponding answer is returned.
+5. Otherwise, the question is sent to Google Gemini.
+6. The response is returned to the Streamlit frontend.
+
+## Environment Configuration
+
+The Gemini API requires a valid GEMINI_API_KEY configured
+in the local .env file.
+
+The actual API key must not be committed to GitHub.
+Refer to the root README.md and .env.example for setup instructions.
 
 ## Responsible Member
 
-Saiyidah - Backend Developer / Model Integrator
+Nurul Saiyidah binti Mohd Rohim
+
+GitHub username: saiyidahrohim
+
+Role: Backend Developer / Model Integrator
 
 ## Status
 
-Backend development is in progress.
+Backend development has been completed and integrated
+with the Streamlit frontend. Initial FAQ retrieval and Gemini
+response generation have been tested.
+
+Further chatbot evaluation using the prepared test cases
+and Python testing script is pending.
