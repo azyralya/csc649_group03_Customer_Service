@@ -32,7 +32,17 @@ The dataset provides predefined customer service answers for StyleAssist's FAQ r
 
 ## Data Sources and Preparation
 
-The original source of the questions and answers and any use of generative AI during dataset preparation must be confirmed by the dataset contributor before final submission.
+The custom FAQ dataset was developed by the Domain
+Specialist with assistance from ChatGPT to generate
+sample customer service questions and answers relevant
+to the fashion retail domain.
+
+The generated content was manually reviewed and edited
+to ensure relevance, clarity and consistency with
+StyleHub's fictional store policies and services.
+
+The final dataset was organised into a CSV file containing
+40 question-and-answer pairs in English.
 
 ## Project Context
 
