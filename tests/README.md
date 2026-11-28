@@ -1,15 +1,18 @@
-
 # StyleAssist Testing
 
-This folder contains test cases and testing scripts for StyleAssist.
+This folder contains test cases and a testing script for
+StyleAssist, an AI-powered customer service chatbot for
+StyleHub, a fictional fashion retail store.
 
 ## Purpose
 
-The purpose of testing is to evaluate whether StyleAssist
-provides accurate and relevant answers to customer questions.
+The purpose of testing is to evaluate the accuracy,
+response relevance, context retention, sentiment handling,
+task completion and user experience of StyleAssist.
 
 ## Testing Categories
 
+The testing approach follows the CSC649 Week 9
 Testing and Evaluating Chatbot Performance guidelines.
 
 | Testing Category | Test IDs | Number of Test Cases |
@@ -20,6 +23,7 @@ Testing and Evaluating Chatbot Performance guidelines.
 | Sentiment Analysis Testing | TC07-TC08 | 2 |
 | Task Completion Rate Testing | TC09-TC10 | 2 |
 | User Experience (UX) Testing | TC11 | 1 |
+| Additional Backend Validation | TC12 | 1 |
 | **Total** | | **12** |
 
 ## Testing Areas
@@ -85,6 +89,34 @@ At the end of execution, the script displays the
 total test cases, passed cases, failed cases,
 skipped cases and pass rate for evaluated cases.
 
+## Manual Testing
+
+Context Retention Testing (TC05-TC06) and User
+Experience Testing (TC11) must be conducted manually
+through the Streamlit interface.
+
+These test cases are skipped by the Python testing script.
+
+Human evaluation is also required to determine whether
+the generated responses satisfy the expected outputs.
+
+## Test Case Format
+
+| Test ID | Type of Test | User Input | Expected Output | Actual Output | Pass/Fail | Notes |
+|---|---|---|---|---|---|---|
+
+## Evaluation Metrics
+
+- Intent Accuracy (%)
+- Response Relevance (%)
+- Context Retention Score (0-2 per flow)
+- Sentiment Handling Score (0-2)
+- Task Completion Rate (%)
+- Average UX Score (1-5)
+
+These metrics are evaluated separately using the
+actual testing results and UX peer evaluation.
+
 ## Testing Report
 
 Detailed testing results, screenshots and observations
@@ -94,9 +126,20 @@ are documented in:
 
 ## Responsible Member
 
-Azyra - Project Leader
+Nur Azyra Alya binti Md Isham
+
+GitHub username: azyralya
+
+Role: Project Leader
 
 ## Status
 
+Initial functional testing has been completed,
+with eight reported functional test cases.
+
 The sample test cases and Python testing script
 have been prepared.
+
+Execution of the new testing script and further
+evaluation covering the six CSC649 Week 9 testing
+categories are pending.
