@@ -18,7 +18,6 @@ StyleHub
 ## Documentation
 
 ### 1. System Architecture
-## System Architecture
 
 StyleAssist uses a hybrid chatbot architecture that
 combines FAQ retrieval with generative AI to provide
@@ -63,19 +62,131 @@ flowchart TD
 6. Otherwise, the question is passed to Google Gemini to generate a response.
 7. The response is displayed through the Streamlit chat interface.
 
-### 3. GitHub Collaboration Evidence
-- Contributor activity screenshots
-- Pull request and review evidence
-- GitHub Issues and Project board screenshots
-- Individual contribution records
+### 2. Meeting Notes
 
-### 4. Group Meeting Notes
-- Meeting dates
-- Tasks discussed
-- Decisions made
-- Responsibilities assigned
+This section records the group's project coordination,
+development progress, decisions and follow-up actions
+throughout the StyleAssist project.
 
-### 5. Presentation Materials
+### Group Members
+
+| Name | Role |
+|---|---|
+| Azyra | Project Leader |
+| Khadijah | Frontend Developer |
+| Saiyidah | Backend Developer |
+| Haida | Domain Specialist |
+
+### Meeting 1 - Project Planning and Task Distribution
+
+- Date: 7/11/2026
+- Platform: Google Meet
+- Attendees: Azyra, Khadijah, Haida, Saiyidah
+
+#### Discussion and Decisions
+
+- Selected Fashion Retail Customer Service as the
+  project domain.
+- Established StyleAssist as the project title.
+- Selected StyleHub as the fictional fashion retailer.
+- Distributed responsibilities among the four members.
+- Selected GitHub for project collaboration.
+
+#### Action Items
+
+- Azyra: Create the repository and manage project tasks.
+- Khadijah: Develop the chatbot frontend.
+- Saiyidah: Develop the backend and AI integration.
+- Haida: Prepare the custom fashion FAQ dataset.
+
+### Meeting 2 - Repository Setup and System Design
+
+- Date: 11/11/2026
+- Platform: Google Meet
+- Attendees: Azyra, Khadijah, Haida, Saiyidah
+
+#### Discussion and Decisions
+
+- Established the project repository structure.
+- Organised project tasks using GitHub Issues.
+- Created a GitHub Project board to track progress.
+- Selected Python and Streamlit for development.
+- Selected Google Gemini for generative AI integration.
+- Used feature branches and pull requests for collaboration.
+
+#### Action Items
+
+- Complete the assigned development tasks.
+- Review teammates' pull requests before merging.
+- Maintain individual GitHub contributions.
+
+### Meeting 3 - Frontend, Backend and Dataset Development
+
+- Date: 21/11/2026
+- Platform: Google Meet
+- Attendees: Azyra, Khadijah, Haida, Saiyidah
+
+#### Project Progress
+
+- Khadijah developed the Streamlit chatbot interface.
+- Saiyidah developed the FAQ retrieval and Gemini
+  integration modules.
+- Haida prepared 40 fashion retail FAQ question-and-answer
+  pairs with assistance from ChatGPT.
+- Azyra coordinated project progress and documentation.
+
+#### Action Items
+
+- Integrate the custom dataset with the backend.
+- Connect the frontend to the chatbot backend.
+- Verify the functionality of the integrated system.
+
+### Meeting 4 - System Integration and Functional Testing
+
+- Date: 23/11/2026
+- Platform: Google Meet
+- Attendees: Azyra, Khadijah, Haida, Saiyidah
+
+#### Project Progress
+
+- Integrated the Streamlit frontend with the Python backend.
+- Integrated FAQ retrieval with the Gemini API fallback.
+- Implemented popular questions and Clear Chat functionality.
+- Completed eight recorded frontend functional tests.
+- Recorded eight passing results for the tested scenarios.
+- Included system screenshots in the testing report.
+
+#### Action Items
+
+- Prepare additional chatbot evaluation test cases.
+- Evaluate response quality and context retention.
+- Document system limitations and testing results.
+
+### Meeting 5 - Final Documentation and Submission Preparation
+
+- Date: 28/11/2026
+- Platform: Google Meet
+- Attendees: Azyra, Khadijah, Haida, Saiyidah
+
+#### Project Progress
+
+- Updated the main project README.
+- Updated the backend and dataset documentation.
+- Prepared additional chatbot test cases and a testing script.
+- Added the system architecture diagram.
+- Continued reviewing the repository documentation.
+
+### Collaboration Summary
+
+The group uses GitHub Issues, a Project board, feature
+branches, commits and pull requests to coordinate
+development activities.
+
+Team members contribute according to their assigned
+roles and review each other's changes before merging
+them into the main branch.
+
+### 3. Presentation Materials
 - Final presentation slides (PDF)
 - Chatbot demonstration video link
 - Screenshots of the completed interface
@@ -83,8 +194,3 @@ flowchart TD
 ## Responsible Member
 
 Azyra - Project Leader
-
-## Status
-
-Documentation is being prepared and will be updated
-throughout project development.
