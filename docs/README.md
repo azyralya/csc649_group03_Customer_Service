@@ -29,19 +29,20 @@ and Google Gemini API integration.
 
 ```mermaid
 flowchart TD
-    A[Customer] --> B[Streamlit Frontend]
-    B --> C[Python Chatbot Backend]
-    C --> D[FAQ Retrieval System]
-    E[Custom FAQ Dataset - 40 Q&A Pairs] --> D
-    D --> F[TF-IDF and Cosine Similarity]
-    F --> G{Similarity Score >= 0.25?}
-    G -->|Yes| H[Return FAQ Answer]
-    G -->|No| I[Google Gemini API]
-    I --> J[Generate AI Response]
-    H --> K[Display Response in Streamlit]
+    A["Customer"] --> B["Streamlit Frontend"]
+    B --> C["Python Chatbot Backend"]
+    C --> D["FAQ Retrieval System"]
+    E["Custom FAQ Dataset - 40 Q&A Pairs"] --> D
+    D --> F["TF-IDF and Cosine Similarity"]
+    F --> G{"Similarity Score >= 0.25?"}
+    G -->|Yes| H["Return FAQ Answer"]
+    G -->|No| I["Google Gemini API"]
+    I --> J["Generate AI Response"]
+    H --> K["Display Response in Streamlit"]
     J --> K
     K --> A
 ```
+
 
 ### Architecture Components
 
@@ -187,9 +188,20 @@ roles and review each other's changes before merging
 them into the main branch.
 
 ### 3. Presentation Materials
+
 - Final presentation slides (PDF)
 - Chatbot demonstration video link
-- Screenshots of the completed interface
+
+## System Screenshots
+
+System screenshots are included in the
+[System Testing Report](SYSTEM_TESTING_REPORT.md).
+
+The screenshots demonstrate:
+
+- The main StyleAssist chatbot interface.
+- Customer service responses.
+- Fashion recommendation responses.
 
 ## Responsible Member
 
