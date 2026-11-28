@@ -23,8 +23,7 @@ Testing and Evaluating Chatbot Performance guidelines.
 | Sentiment Analysis Testing | TC07-TC08 | 2 |
 | Task Completion Rate Testing | TC09-TC10 | 2 |
 | User Experience (UX) Testing | TC11 | 1 |
-| Additional Backend Validation | TC12 | 1 |
-| **Total** | | **12** |
+| **Total** | | **11** |
 
 ## Testing Areas
 
