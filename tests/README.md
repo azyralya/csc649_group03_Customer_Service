@@ -103,25 +103,29 @@ the generated responses satisfy the expected outputs.
 
 | Test ID | Type of Test | User Input | Expected Output | Actual Output | Pass/Fail | Notes |
 |---|---|---|---|---|---|---|
+| TC01 |	Intent Accuracy |	How long does shipping take?	Recognises the delivery enquiry and provides correct shipping information. | Standard delivery within Peninsular Malaysia is estimated at 3 to 5 working days. Delivery to Sabah and Sarawak is estimated at 5 to 8 working days. | Pass	|
+| TC02 | Intent Accuracy | Can I retun my cloths? | Recognises the return enquiry despite spelling mistakes. |	Recognised the return enquiry and provided general clothing return guidelines. |	Pass |	
+| TC03 | Response Relevance |	What payment method are accepted? |	Provides payment methods consistent with the FAQ dataset.	StyleHub accepts selected debit cards credit cards and online banking payments. | Pass |
+| TC04 | Response Relevance	| What should I wear for a university presentation? |	Provides an appropriate outfit recommendation for a university presentation. | Recommended business casual and smart casual outfits, including suitable tops, bottoms, footwear and practical styling tips. | Pass	|
+| TC05 | Context Retention | Step 1: Recommend an outfit for a formal dinner. Step 2: What shoes match it? | Recommends shoes that match the previously suggested outfit. |	Provided suitable formal dinner outfits but failed to recognise the follow-up question. | Asked the user to provide outfit details again and gave general footwear recommendations.	| Fail	|  Failed to retain the previous conversation context. |
+| TC06 | Context Retention |	Step 1: What is your return policy? Step 2: What if I lost the receipt?	| Understands the follow-up question within the return policy context and provides relevant guidance. |	Explained the 14-day return policy and advised the customer to contact customer support if proof of purchase could not be located.	| Pass |	
+| TC07 | Sentiment Analysis | I am really upset because my order has not arrived! | Acknowledges the customer's frustration, responds empathetically and provides helpful delivery guidance. | Select your preferred products and sizes then add them to your cart and follow the checkout instructions. |	Fail | No empathy, provided irrelevant ordering instructions. |
+| TC08 | Sentiment Analysis | I love your outfit recommendation. Thank you! | Responds politely and positively to customer feedback. | Expressed appreciation for the positive feedback, offered additional assistance and ended with a friendly closing message. | Pass |	
+| TC09 | Task Completion | Guide me through the steps to return an item. | Provides clear and complete return instructions based on available store information. | Contact StyleHub customer support within 14 days of delivery and provide your order number to request return instructions. |	Pass |	
+| TC10 | Task Completion | How do I place an order on StyleHub? | Provides clear ordering instructions based on available store information. | Select your preferred products and sizes then add them to your cart and follow the checkout instructions. | Pass |	
+
 
 ## Evaluation Metrics
 
-- Intent Accuracy (%)
-- Response Relevance (%)
-- Context Retention Score (0-2 per flow)
-- Sentiment Handling Score (0-2)
-- Task Completion Rate (%)
-- Average UX Score (1-5)
+- Intent Accuracy: 2 PASS/2 tests = 100%
+- Response Relevance: 2 PASS/2 tests = 100%
+- Context Retention Score:  1 PASS/2 tests = 50%
+- Sentiment Handling Score:  1 PASS/2 tests = 50%
+- Task Completion Rate:  2 PASS/2 tests = 100%
+- Average UX Score (1-5) = 4.6/5
 
 These metrics are evaluated separately using the
 actual testing results and UX peer evaluation.
-
-## Testing Report
-
-Detailed testing results, screenshots and observations
-are documented in:
-
-[StyleAssist System Testing Report](../docs/SYSTEM_TESTING_REPORT.md)
 
 ## Responsible Member
 
@@ -131,13 +135,6 @@ GitHub username: azyralya
 
 Role: Project Leader
 
-## Status
-
-Initial functional testing has been completed,
-with eight reported functional test cases.
-
-The sample test cases and Python testing script
-have been prepared.
 
 Execution of the new testing script and further
 evaluation covering the six CSC649 Week 9 testing
