@@ -1,12 +1,12 @@
-Test_ID,Type_of_Test,User_Input,Expected_Output,Check_Mode
-TC01,Intent Accuracy,How long does shipping take?,Recognise a delivery enquiry and provide delivery information consistent with the FAQ dataset.,manual
-TC02,Intent Accuracy,Can i retun my cloths?,Recognise a return enquiry despite spelling mistakes.,manual
-TC03,Response Relevance,What payment methods are accepted?,Provide payment information consistent with the FAQ dataset.,manual
-TC04,Response Relevance,What should I wear for a university presentation?,Provide a relevant and appropriate outfit recommendation.,manual
-TC05,Context Retention,Recommend an outfit for a formal dinner. | What shoes match it?,Recommend shoes that match the previously suggested outfit.,multi_turn
-TC06,Context Retention,What is your return policy? | What if I lost the receipt?,Maintain the return policy context when answering the follow-up question.,multi_turn
-TC07,Sentiment Analysis,I am really upset because my order has not arrived!,Acknowledge the frustration and provide helpful delivery guidance.,manual
-TC08,Sentiment Analysis,I love your outfit recommendation. Thank you!,Respond politely and positively to the customer feedback.,manual
-TC09,Task Completion,Guide me through the steps to return an item.,Provide relevant return instructions consistent with the FAQ dataset.,manual
-TC10,Task Completion,How do I place an order on StyleHub?,Provide clear ordering instructions consistent with available store information.,manual
-TC11,User Experience,Peer evaluation of the chatbot interface.,Provide a clear and easy-to-use interface with smooth interaction.,peer_review
+Test_ID,Type_of_Test,User_Input,Expected_Output
+TC01,Intent Accuracy,How long does shipping take?,Recognise a delivery enquiry and provide delivery information consistent with the FAQ dataset.
+TC02,Intent Accuracy,Can i retun my cloths?,Recognise a return enquiry despite spelling mistakes.
+TC03,Response Relevance,What payment methods are accepted?,Provide payment information consistent with the FAQ dataset.
+TC04,Response Relevance,What should I wear for a university presentation?,Provide a relevant and appropriate outfit recommendation.
+TC05,Context Retention,Recommend an outfit for a formal dinner. | What shoes match it?,Recommend shoes that match the previously suggested outfit.
+TC06,Context Retention,What is your return policy? | What if I lost the receipt?,Maintain the return policy context when answering the follow-up question.
+TC07,Sentiment Analysis,I am really upset because my order has not arrived!,Acknowledge the frustration and provide helpful delivery guidance.
+TC08,Sentiment Analysis,I love your outfit recommendation. Thank you!,Respond politely and positively to the customer feedback.
+TC09,Task Completion,Guide me through the steps to return an item.,Provide relevant return instructions consistent with the FAQ dataset.
+TC10,Task Completion,How do I place an order on StyleHub?,Provide clear ordering instructions consistent with available store information.
+
