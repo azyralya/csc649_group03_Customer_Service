@@ -27,22 +27,7 @@ The system consists of a Streamlit frontend, a Python
 backend, a custom FAQ dataset, an FAQ retrieval module
 and Google Gemini API integration.
 
-```mermaid
-flowchart TD
-    A["Customer"] --> B["Streamlit Frontend"]
-    B --> C["Python Chatbot Backend"]
-    C --> D["FAQ Retrieval System"]
-    E["Custom FAQ Dataset - 40 Q&A Pairs"] --> D
-    D --> F["TF-IDF and Cosine Similarity"]
-    F --> G{"Similarity Score >= 0.25?"}
-    G -->|Yes| H["Return FAQ Answer"]
-    G -->|No| I["Google Gemini API"]
-    I --> J["Generate AI Response"]
-    H --> K["Display Response in Streamlit"]
-    J --> K
-    K --> A
-```
-
+<img width="971" height="491" alt="image" src="https://github.com/user-attachments/assets/1fea6a2f-2847-4b99-b013-eaa11d865fd8" />
 
 ### Architecture Components
 
@@ -185,8 +170,15 @@ them into the main branch.
 
 ## System Screenshots
 
-System screenshots are included in the
-[System Testing Report](SYSTEM_TESTING_REPORT.md).
+Confirmed screenshot:
+<img width="940" height="439" alt="image" src="https://github.com/user-attachments/assets/8ae2c86a-354a-46ff-bcc8-5db6e0c4e1fb" />
+The figure shows the main interface of StyleAssist, developed using Streamlit. It includes the welcome message, popular suggested questions, sidebar navigation and Pastel Baby Blue theme.
+
+<img width="940" height="428" alt="image" src="https://github.com/user-attachments/assets/f0bd4070-f328-4e23-9fbd-c403ef20f11d" />
+The figure shows a customer asking about StyleHub's return policy through the Streamlit chat interface. StyleAssist processes the question using the integrated chatbot backend and displays the response in the conversation.
+
+<img width="940" height="427" alt="image" src="https://github.com/user-attachments/assets/90318417-8855-444a-a9af-c59ae80a32fd" />
+The figure shows StyleAssist responding to a user's request for an outfit recommendation for a university presentation. The chatbot provides fashion-related suggestions through the Streamlit interface, demonstrating its ability to handle customer enquiries beyond basic store information.
 
 The screenshots demonstrate:
 
