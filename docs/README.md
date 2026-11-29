@@ -69,15 +69,6 @@ This section records the group's project coordination,
 development progress, decisions and follow-up actions
 throughout the StyleAssist project.
 
-### Group Members
-
-| Name | Role |
-|---|---|
-| Azyra | Project Leader |
-| Khadijah | Frontend Developer |
-| Saiyidah | Backend Developer |
-| Haida | Domain Specialist |
-
 ### Meeting 1 - Project Planning and Task Distribution
 
 - Date: 7/11/2026
@@ -202,7 +193,3 @@ The screenshots demonstrate:
 - The main StyleAssist chatbot interface.
 - Customer service responses.
 - Fashion recommendation responses.
-
-## Responsible Member
-
-Azyra - Project Leader
