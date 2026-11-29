@@ -73,6 +73,3 @@ Role: Backend Developer / Model Integrator
 Backend development has been completed and integrated
 with the Streamlit frontend. Initial FAQ retrieval and Gemini
 response generation have been tested.
-
-Further chatbot evaluation using the prepared test cases
-and Python testing script is pending.
