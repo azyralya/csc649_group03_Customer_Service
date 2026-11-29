@@ -54,19 +54,6 @@ the corresponding FAQ answer is returned.
 If no suitable FAQ match is found, the chatbot uses
 Google Gemini to generate a response.
 
-## Generative AI Usage
-
-ChatGPT was used to assist in generating the custom
-fashion retail FAQ questions and answers.
-
-## Limitations
-
-- The dataset contains only 40 question-and-answer pairs.
-- The dataset may not cover every possible customer enquiry.
-- The store policies and services are fictional examples.
-- The dataset does not represent verified policies of
-  a real fashion retail company.
-
 ## Responsible Member
 
 Siti Norhaida Azmina binti Mohd Yunus
@@ -75,7 +62,3 @@ GitHub username: haidaazmina
 
 Role: Domain Specialist
 
-## Status
-
-The custom FAQ dataset has been created and integrated
-with the StyleAssist backend.
