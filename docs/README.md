@@ -165,8 +165,8 @@ them into the main branch.
 
 ### 3. Presentation Materials
 
-- Final presentation slides (PDF)
-- [Chatbot demonstration video link:](https://drive.google.com/file/d/1P9HRDmVEMzOWLdTjwyeYRJOKp4Vf56rQ/view?usp=sharing)
+- [Final presentation slides (PDF)](https://drive.google.com/file/d/12hshNDmTO1XSCvXa6LHscyWvnP6vJCDa/view?usp=sharing)
+- [Chatbot demonstration video link](https://drive.google.com/file/d/1P9HRDmVEMzOWLdTjwyeYRJOKp4Vf56rQ/view?usp=sharing)
 
 ## System Screenshots
 
