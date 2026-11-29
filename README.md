@@ -215,3 +215,5 @@ The system has the following limitations:
 ChatGPT was used to support code understanding and project documentation. Google Gemini was integrated to generate chatbot responses when no suitable FAQ match was found.
 
 The group reviewed and tested the results. Further details are provided in the official FSKM GenAI declaration.
+
+[GenAI Tools Usage Declaration](https://drive.google.com/file/d/191exUmjY2iSjYS9_vBvRLePzKqC3W-NY/view?usp=sharing)
