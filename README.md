@@ -61,30 +61,7 @@ StyleAssist uses a hybrid chatbot architecture that combines FAQ retrieval with 
 
 ### System Flow
 
-```text
-Customer Question
-        |
-        v
-Input Validation
-        |
-        v
-FAQ Retrieval (TF-IDF + Cosine Similarity)
-        |
-        v
-Best Similarity Score >= 0.25?
-        |
-   +----+----+
-   |         |
-  Yes        No
-   |         |
-   v         v
-FAQ Answer   Gemini API
-   |         |
-   +----+----+
-        |
-        v
-Chatbot Response
-```
+<img width="971" height="491" alt="image" src="https://github.com/user-attachments/assets/b8b2a2b7-e592-477b-a34f-8e4580d9f932" />
 
 The FAQ retrieval method is used first. Gemini is called only when no FAQ match meets the similarity threshold.
  
@@ -199,12 +176,14 @@ StyleAssist searches the custom FAQ dataset first. If no sufficiently similar FA
 **Note:** FAQ retrieval can work without a Gemini API key, but Gemini fallback responses require a valid API key and an available API service.
  
 ## Demo
-[Link to the video and screenshots]
+[Watch StyleAssist Demo Video](https://drive.google.com/file/d/1P9HRDmVEMzOWLdTjwyeYRJOKp4Vf56rQ/view?usp=sharing)
 
 <img width="940" height="439" alt="image" src="https://github.com/user-attachments/assets/229effe5-1b1a-40a4-90f7-659efcdaf3fb" />
 Figure 1: StyleAssist Chatbot Welcome Interface
+
 <img width="940" height="428" alt="image" src="https://github.com/user-attachments/assets/012bf514-0409-4a5b-9f12-b7fe794147f8" />
 Figure 2: StyleAssist Chatbot FAQ Conversation
+
 <img width="940" height="427" alt="image" src="https://github.com/user-attachments/assets/237d2069-16fa-4730-8118-02eaa4ba8def" />
 Figure 3: StyleAssist Fashion Recommendation Conversation
  
@@ -228,9 +207,6 @@ The system has the following limitations:
 
 7. **English-Focused FAQ Retrieval:** The FAQ dataset is written in English, and the TF-IDF vectorizer uses English stop words. Questions written in other languages may not retrieve relevant FAQ answers reliably.
 
-### Future Improvements
-
-Possible improvements include expanding the FAQ dataset, refining the retrieval threshold, supporting multiple languages, improving AI response validation and integrating real-time retail information.
  
 ## GenAI Use
 
