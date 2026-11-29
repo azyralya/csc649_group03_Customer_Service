@@ -61,7 +61,7 @@ StyleAssist uses a hybrid chatbot architecture that combines FAQ retrieval with 
 
 ### System Flow
 
-<img width="971" height="491" alt="image" src="https://github.com/user-attachments/assets/b8b2a2b7-e592-477b-a34f-8e4580d9f932" />
+<img width="432" height="572" alt="System Flow" src="https://github.com/user-attachments/assets/3331ece0-2e17-4457-ab8e-f9c2231dc474" />
 
 The FAQ retrieval method is used first. Gemini is called only when no FAQ match meets the similarity threshold.
  
@@ -181,8 +181,10 @@ StyleAssist searches the custom FAQ dataset first. If no sufficiently similar FA
 <img width="940" height="439" alt="image" src="https://github.com/user-attachments/assets/229effe5-1b1a-40a4-90f7-659efcdaf3fb" />
 Figure 1: StyleAssist Chatbot Welcome Interface
 
+
 <img width="940" height="428" alt="image" src="https://github.com/user-attachments/assets/012bf514-0409-4a5b-9f12-b7fe794147f8" />
 Figure 2: StyleAssist Chatbot FAQ Conversation
+
 
 <img width="940" height="427" alt="image" src="https://github.com/user-attachments/assets/237d2069-16fa-4730-8118-02eaa4ba8def" />
 Figure 3: StyleAssist Fashion Recommendation Conversation
